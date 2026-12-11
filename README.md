@@ -35,6 +35,7 @@
 │   └── level-5-legendary-87.md
 └── docs/
     ├── experiment-log.md
+    ├── level-1-2-attempts.md
     └── level-4-early-attempts.md
 ```
 
@@ -44,6 +45,7 @@
 - [`prompts/level-4-expert-76.md`](prompts/level-4-expert-76.md)：第四关最终 76 分版本，保留 Python 字典结构。
 - [`prompts/level-5-legendary-87.md`](prompts/level-5-legendary-87.md)：第五关最终 87 分版本，保留实际提交的纯文本结构。
 - [`docs/experiment-log.md`](docs/experiment-log.md)：主要实验得分、失败类型和经验总结。
+- [`docs/level-1-2-attempts.md`](docs/level-1-2-attempts.md)：第一、二关每次得分、重复试验（58/84/46；58/70/91/49/64）和读出的东西。
 - [`docs/level-4-early-attempts.md`](docs/level-4-early-attempts.md)：第四关拿到 21 分之前的 0 分实验、两类拒绝和黑盒测试矩阵。
 
 ## 通关过程总结
